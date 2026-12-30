@@ -1,0 +1,219 @@
+{
+  "experiment": "S175 diagnostic replay of cached S174 predictions",
+  "scope": "Development holdout, geometry reconstruction agreement not physical truth",
+  "regions": {
+    "upper": {
+      "positions": 37180,
+      "raw_model_mae_um": 6.938449859619141,
+      "raw_harmonic_mae_um": 14.499932289123535,
+      "raw_model_vs_harmonic_pct_better": 77.41258741258741,
+      "raw_model_worse_by_over_20um": 291,
+      "raw_model_better_by_over_20um": 4689,
+      "severe_model_count_gt60": 454,
+      "severe_harmonic_count_gt60": 926,
+      "severe_model_but_not_harmonic": 142,
+      "severe_harmonic_but_not_model": 614,
+      "qualifying_blocks": 25,
+      "model_better_blocks_than_harmonic": 25,
+      "worst_qualifying_block_gains_um": [
+        1.2969,
+        2.7271,
+        3.5844,
+        3.6415,
+        3.7298,
+        4.4243,
+        4.8644,
+        5.3004
+      ],
+      "model_gt60_positions": [
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          34
+        ],
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          36
+        ],
+        [
+          0,
+          173
+        ],
+        [
+          0,
+          174
+        ],
+        [
+          0,
+          175
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          19
+        ]
+      ]
+    },
+    "echo": {
+      "positions": 38120,
+      "raw_model_mae_um": 15.28872013092041,
+      "raw_harmonic_mae_um": 21.310287475585938,
+      "raw_model_vs_harmonic_pct_better": 70.20724029380902,
+      "raw_model_worse_by_over_20um": 1102,
+      "raw_model_better_by_over_20um": 5041,
+      "severe_model_count_gt60": 1950,
+      "severe_harmonic_count_gt60": 2025,
+      "severe_model_but_not_harmonic": 574,
+      "severe_harmonic_but_not_model": 649,
+      "qualifying_blocks": 31,
+      "model_better_blocks_than_harmonic": 28,
+      "worst_qualifying_block_gains_um": [
+        -3.0723,
+        -0.535,
+        -0.2859,
+        0.9099,
+        1.183,
+        1.2013,
+        1.3066,
+        1.5123
+      ],
+      "model_gt60_positions": [
+        [
+          0,
+          257
+        ],
+        [
+          0,
+          258
+        ],
+        [
+          0,
+          259
+        ],
+        [
+          0,
+          260
+        ],
+        [
+          0,
+          261
+        ],
+        [
+          1,
+          257
+        ],
+        [
+          1,
+          258
+        ],
+        [
+          1,
+          259
+        ],
+        [
+          1,
+          260
+        ],
+        [
+          1,
+          261
+        ],
+        [
+          1,
+          263
+        ],
+        [
+          2,
+          257
+        ],
+        [
+          2,
+          258
+        ],
+        [
+          2,
+          259
+        ],
+        [
+          2,
+          260
+        ],
+        [
+          2,
+          261
+        ],
+        [
+          3,
+          257
+        ],
+        [
+          3,
+          258
+        ],
+        [
+          3,
+          259
+        ],
+        [
+          3,
+          260
+        ]
+      ]
+    }
+  },
+  "warning": "Spatial checkerboard blocks can be correlated; bootstrap bands descriptive, not a calibrated independent confidence interval."
+}

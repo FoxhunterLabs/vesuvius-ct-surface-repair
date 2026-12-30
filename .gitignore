@@ -1,0 +1,13 @@
+# Research inputs and outputs are private artifacts, not part of this repository.
+.private-replay/
+*.npz
+*.npy
+*.tif
+*.tiff
+*.tifxyz/
+*.pt
+*.safetensors
+*.zip
+*.pyc
+__pycache__/
+.venv/
